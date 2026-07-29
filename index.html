@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text to Speech App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="card">
+        <h1>Text to Speech App</h1>
+        <p class="subtitle">Type some text, choose a voice, and make the browser speak it aloud.</p>
+
+        <form id="speech-form" class="speech-form">
+          <label for="text-input">Text to speak</label>
+          <textarea id="text-input" rows="6" placeholder="Type anything you want the app to say..."></textarea>
+          <div id="char-count" class="char-count">0 characters</div>
+
+          <div class="controls-grid">
+            <label class="control">
+              <span>Voice</span>
+              <select id="voice-select"></select>
+            </label>
+
+            <label class="control">
+              <span>Rate</span>
+              <input id="rate" type="range" min="0.5" max="2" step="0.1" value="1" />
+              <span id="rate-value" class="value-text">1.0x</span>
+            </label>
+
+            <label class="control">
+              <span>Pitch</span>
+              <input id="pitch" type="range" min="0" max="2" step="0.1" value="1" />
+              <span id="pitch-value" class="value-text">1.0x</span>
+            </label>
+
+            <label class="control">
+              <span>Volume</span>
+              <input id="volume" type="range" min="0" max="1" step="0.1" value="1" />
+              <span id="volume-value" class="value-text">1.0x</span>
+            </label>
+          </div>
+
+          <p id="voice-info" class="voice-info">Voice info will appear here.</p>
+
+          <div class="button-row">
+            <button id="speak-btn" type="button">Speak</button>
+            <button id="pause-btn" type="button" class="secondary">Pause</button>
+            <button id="resume-btn" type="button" class="secondary">Resume</button>
+            <button id="stop-btn" type="button" class="secondary">Stop</button>
+            <button id="clear-btn" type="button" class="secondary">Clear</button>
+          </div>
+
+          <p id="status" class="status">Ready to speak.</p>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
